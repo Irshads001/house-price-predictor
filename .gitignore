@@ -1,0 +1,6 @@
+Ye zaroori hai taaki faltu files upload na ho.
+
+```text
+__pycache__/
+*.pkl
+.DS_Store
